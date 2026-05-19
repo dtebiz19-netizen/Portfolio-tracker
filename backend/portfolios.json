@@ -1,0 +1,26 @@
+{
+    "port_1779200477057": {
+        "id": "port_1779200477057",
+        "name": "Test",
+        "stocks": [
+            {
+                "ticker": "GOOG",
+                "weight": 10.0,
+                "avg_buy_price": 5.0,
+                "current_price": 8.0
+            },
+            {
+                "ticker": "META",
+                "weight": 10.0,
+                "avg_buy_price": 5.0,
+                "current_price": 6.0
+            },
+            {
+                "ticker": "MU",
+                "weight": 5.0,
+                "avg_buy_price": 3.0,
+                "current_price": 4.0
+            }
+        ]
+    }
+}
